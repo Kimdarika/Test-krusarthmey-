@@ -1,0 +1,6 @@
+{
+  "name": "Krousar Thmey Organization",
+  "description": "Comprehensive and professional portal for Krousar Thmey, Cambodia's first foundation for sensory-impaired children. Integrates interactive Cambodian Sign Language (CSL) learning emulators, child welfare programs, audited reports, media libraries, news streams, and secure sponsorship hubs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
